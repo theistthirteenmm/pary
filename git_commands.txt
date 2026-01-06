@@ -1,0 +1,25 @@
+# دستورات Git برای ارسال پروژه به GitHub
+
+# 1. ابتدا مطمئن شو که Git نصب هست
+git --version
+
+# 2. تنظیم اطلاعات Git (اگر قبلاً نکردی)
+git config --global user.name "نام تو"
+git config --global user.email "ایمیل تو"
+
+# 3. مقداردهی اولیه Git در پوشه پروژه
+git init
+
+# 4. اضافه کردن فایل‌ها
+git add .
+
+# 5. اولین commit
+git commit -m "Initial commit: ITPNews company extractor"
+
+# 6. اضافه کردن remote repository
+git remote add origin https://github.com/theistthirteenmm/pary.git
+
+# 7. ارسال به GitHub
+git push -u origin main
+
+# اگر خطای authentication گرفتی، از Personal Access Token استفاده کن
